@@ -1,3 +1,4 @@
+# Racer icons
 Racer icons use the same coloration system as other [recolorable materials](https://github.com/EikoBiko/KART-SDK/wiki/Recolorable-Materials), and as such, need a color map to support color changing.
 
 ## Style tips
