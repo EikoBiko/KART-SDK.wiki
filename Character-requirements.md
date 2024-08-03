@@ -20,4 +20,4 @@ In order for a character to properly function in-game, there are a few requireme
 | Racer Icon Colormap | The map of how to distribute the primary and secondary colors. | <img src="https://github.com/user-attachments/assets/14b957cc-924a-43a7-95c1-ad5a52cf70ec" height=64px> |
 | Default Primary Color | The character's default primary color. | ![primary](https://placehold.co/64x32/d74b33/d74b33) |
 | Default Secondary Color | The character's default secondary color. | ![secondary](https://placehold.co/64x32/60bd4d/60bd4d) |
-| Ad Sheet | A sheet of ads that will be pasted around the track when the race starts. | <img src="https://github.com/user-attachments/assets/079ef465-7784-4924-b92f-eaab33a8b2a9" height=64px>  |
+| Ad Sheet | A sheet of ads that will be pasted around the track when the race starts. | <img src="https://github.com/user-attachments/assets/079ef465-7784-4924-b92f-eaab33a8b2a9" height=128px>  |
