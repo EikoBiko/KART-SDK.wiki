@@ -10,8 +10,8 @@
 ### Racer Creation
 1. Racer requirements
 2. Racer animations
-3. Finishing racers
-4. Racer creation tips
+3. [Finishing Racers](https://github.com/EikoBiko/KART-SDK/wiki/Finishing-Racers)
+4. [Racer creation tips](https://github.com/EikoBiko/KART-SDK/wiki/Racer-tips)
 ### Vehicle Creation
 1. Vehicle requirements
 2. Vehicle animations
