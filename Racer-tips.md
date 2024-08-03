@@ -1,7 +1,7 @@
 # Racer icons
-Racer icons use the same coloration system as other [recolorable materials](https://github.com/EikoBiko/KART-SDK/wiki/Recolorable-Materials), and as such, need a color map to support color changing.
+Racer icons are used in the minimap and various other locations throughout the game. Icons use the same coloration system as other [recolorable materials](https://github.com/EikoBiko/KART-SDK/wiki/Recolorable-Materials), and as such, need a color map to support color changing.
 
-## Style tips
+## Icon style tips
 To match the style of vanilla characters, icons must match the following:
 1. 2-3 colors. Two for primary/secondary, one for details.
 2. 512x512 resolution.
