@@ -19,6 +19,8 @@
 4. Vehicle creation tips
 ### Horn Creation
 1. Creating a horn
+### General Guides
+1. Recolorable materials
 ### Finishing your mod
 1. Testing your creations
 2. Creating mod data
