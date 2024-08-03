@@ -1,4 +1,4 @@
-This article assumes you've already created a character prefab and all the animations you need. Once you've done that, you can create a Racer by right clicking in the project view and navigating to Create > Racer. You can name this file whatever you like.
+This article assumes you've already created a character prefab and all the animations you need. Once you've done that, you need to create an actual Racer by right clicking in the project view and navigating to Create > KART SDK > Racer. You can name this file whatever you like; the character data inside is what's important.
 
 ## Racer Component
 <img align="left" src="https://static.wikia.nocookie.net/c__/images/c/cf/JAPQoute.png/revision/latest?cb=20120925090301&path-prefix=cavestory" height=128px> Within the Racer object (you can name it whatever you want) there are multiple attributes. In the examples, let's imagine we're creating the character **Quote** from [Cave Story](https://store.steampowered.com/app/200900/Cave_Story/) (pictured left.)
