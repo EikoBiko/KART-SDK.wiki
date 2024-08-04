@@ -30,7 +30,7 @@ Select the Simple Character in the Controller menu at the top. Then, you can sim
 
 ![image](https://github.com/user-attachments/assets/28f12f59-4ebc-4410-89dd-f2d4343844c5)
 
-After you are done, you can skip to the end of this article.
+After you are done, you can skip to [the end of this article](https://github.com/EikoBiko/KART-SDK/wiki/Setting-up-character-animations#adding-the-controller).
 
 
 ## Advanced Controller setup
