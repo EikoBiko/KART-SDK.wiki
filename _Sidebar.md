@@ -20,7 +20,7 @@
 ### Horn Creation
 1. Creating a horn
 ### Misc. Guides
-1. Recolorable materials
+1. [Recolorable materials](https://github.com/EikoBiko/KART-SDK/wiki/Recolorable-Materials)
 ### Finishing your mod
 1. Testing your creations
 2. Creating mod data
