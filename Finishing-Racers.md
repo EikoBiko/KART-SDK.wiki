@@ -1,6 +1,6 @@
 This article assumes you've already created a [character](https://github.com/EikoBiko/KART-SDK/wiki/Creating-a-character) and [all the animations](https://github.com/EikoBiko/KART-SDK/wiki/Setting-up-character-animations) you need. 
 
-First thing you need to do is create a prefab by clicking and dragging your character object into the Project view. Once you've done that, you need to create an actual Racer object by right clicking in the Project view and navigating to `Create > KART SDK > Racer`. You can name this file whatever you like; the character data inside is what's important.
+First thing you need to do is create a prefab by clicking and dragging your character object into the Project view. Once you've done that, you need to create an actual Racer by right clicking in the Project view and navigating to `Create > KART SDK > Racer`. You can name this file whatever you like; the character data inside is what's important.
 
 ## Racer Component
 <img align="left" src="https://static.wikia.nocookie.net/c__/images/c/cf/JAPQoute.png/revision/latest?cb=20120925090301&path-prefix=cavestory" height=128px> Within the Racer object (you can name it whatever you want) there are multiple attributes. In the examples, let's imagine we're creating the character **Quote** from [Cave Story](https://store.steampowered.com/app/200900/Cave_Story/) (pictured left.)
@@ -16,3 +16,5 @@ First thing you need to do is create a prefab by clicking and dragging your char
 | Default Primary Color | The character's default primary color. | ![primary](https://placehold.co/64x32/d74b33/d74b33) |
 | Default Secondary Color | The character's default secondary color. | ![secondary](https://placehold.co/64x32/60bd4d/60bd4d) |
 | Ad Sheet | A sheet of ads that will be pasted around the track when the race starts. | <img src="https://github.com/user-attachments/assets/079ef465-7784-4924-b92f-eaab33a8b2a9" height=128px>  |
+
+After you've filled out the Racer script, you're done!
