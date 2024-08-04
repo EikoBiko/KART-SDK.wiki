@@ -1,3 +1,5 @@
+This article assumes you've already created a [character](https://github.com/EikoBiko/KART-SDK/wiki/Creating-a-character). 
+
 # Animations
 
 **Disclaimer: I fully expect this to be the most bothersome part of the process. Hopefully in the future I can create some basic rigs that people can fit their own characters to, but for now you'll have to figure out the animations on your own.**
