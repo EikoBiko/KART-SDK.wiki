@@ -1,7 +1,7 @@
 In order for a character to properly function in-game, there are a few steps:
 
-1. Create & import a character model from another software (ie. Blender)
-2. Create an animator & animations for the model
+1. Create & import a character model into Unity from another software (ie. Blender)
+2. Create an Animator for the model
 3. Add a recolorable material to the model
 4. Add a Character Properties script
 
